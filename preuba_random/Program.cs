@@ -6,6 +6,10 @@
         {
             Console.WriteLine("Hola amigos bienvenidos!");
 
+
+            Persona p1 = new Persona("Romaña");
+            p1.saludar();
+
         }
     }
 }
